@@ -1,0 +1,6 @@
+|SI.NO|CONCEPT|PARTS USED|MECHANISM/WORKING PROCESS IDENTIFIED|LINKS|
+|-----|-------|----------|------------------------------------|-----|
+|1|Movement of bot| Geared DC motor |The torque and changeable of the DC gear motor, in addition to batteries to aid movement.|
+|2|Dispensing rangoli| Rangoli making pen| In this type of rangoli dispenser there would be a rangoli dispensing point through which rangoli is dispensed, which opens and closes according to the need and position of the bot.|
+|3|Indication| Manual powder sensor| The radar level sensor is installed to send microwaves of the product surface, which in turn reflects back to the senser .| https://www.directindustry.com/industrial-manufacturer/microwave-level-sensor-238631.html|
+|4|Arduino mega 2560| It works on the principle of inverse kinetics. The outline coordinates of the image of the drawing are stored in an array in Arduino code. Arduino board is connected to PC to develop code which will instruct and run the motors|https://create.arduino.cc/projecthub/RoboticsEveryDay/drawing-robot-arduino-servo-robot-rangoli-making-robot-7e3d60|
