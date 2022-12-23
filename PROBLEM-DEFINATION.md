@@ -20,5 +20,6 @@ QUESTION AND ANSWER
 12|Should the machine be able to indicate the process completion?| Yes I want it to indicate|------|-----------|Yes|
 
 
-PROBLEM DEFINATION;
+PROBLEM DEFINATION:
+
 Design a semi-automatic rangoli bot, which is able to dispense accurate lines without being smudged. It should be light weight , user friendly and portable. It should be able to complete rangoli within 5 to 10 minutes. The bot should be able to draw multiple designs. It should indicate once the design is completed and should not exceed a budget of RS-4000. 
