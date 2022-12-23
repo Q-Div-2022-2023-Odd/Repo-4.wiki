@@ -1,10 +1,11 @@
- Objectives
+|Objectives|
+|----------|
+|Safety|
+|Ease to use|
+|Portability|
+|Use of standard parts|
+|Cost|
 
-| Safety|
-| Ease to use|
-| Portability|
-| Use of standard parts|
-| Cost|
 
 
 Weightage Of Stated Objectives
