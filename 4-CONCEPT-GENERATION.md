@@ -66,6 +66,14 @@ Function tree
 |4| Rangoli sensor| Radar sensor| Electric ceramic sensor| Manual powder senser| Metallic senser|
 
 
+GENERATED CONCEPT
+
+design 3
+
+![image](https://user-images.githubusercontent.com/119830709/209295452-94031097-4a36-4617-9a35-0b1de3421e10.png)
+
+
+
 
 
 
