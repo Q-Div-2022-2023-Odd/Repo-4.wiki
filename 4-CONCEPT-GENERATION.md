@@ -60,8 +60,8 @@ Function tree
 
 |SL.NO| FUNCTIONS| MEAN 1| MEAN 2| MEAN 3| MEAN 4|
 |-----|----------|-------|-------|-------|-------|
-|1| Switches| 
-![image](https://user-images.githubusercontent.com/119830709/209269726-e283cf87-b647-4f42-8f13-7bc2568afdf3.png)|---|---|----|
+|1| Switches| ![image](https://user-images.githubusercontent.com/119830709/209269726-e283cf87-b647-4f42-8f13-7bc2568afdf3.png)
+|---|---|----|
 
 
 
