@@ -10,6 +10,7 @@
 Weightage Of Stated Objectives
 
 | Objectives| Weightage|
+|------|--------|
 
 | Safety    | 8        |
 | Ease of use| 9       |
@@ -22,6 +23,7 @@ Pugh Chart
 
 
 | Design Objectives| Weights| Design 1| Design 2| Design 3| Design 4|
+|-----------------| --------| ------| ---------|---------|---------|
 | Safety           |    8   | Datum   |   +     |   +     |   0     |
 | Ease of use      |    9   | Datum   |   -     |   +     |   --    |
 | Portability      |    5   | Datum   |   +     |   ++    |   +     |
@@ -38,6 +40,7 @@ JUSTIFICATION FOR SCORE GIVEN
 Design 1 
 
 | Objectives| Score Allocated| Justification for given score|
+|-----------|----------------|------------------------------|
 | Safety    |   Datum        |   Reference                  |
 | Ease of use|  Datum        |   Reference                  |
 | Portability|  Datum        |   Reference                  |
@@ -48,6 +51,7 @@ Design 1
 Design 2 
 
 | Objectives| Score Allocated| Justification for given score|
+|-----------|----------------|-----------------------------|
 | Safety    |     +          | The bot can be easily lifted |  
 | Ease of use|     -         | It is not easy to use        |
 | Portability|    +          | It is capable of moving around|
@@ -58,6 +62,7 @@ Design 2
 Design 3
 
 | Objectives| Score Allocated| Justification for given score|
+|-----------|---------------|------------------------------|
 | Safety    |     +          | As it consists of automatic switch it is safe to use |
 | Ease of use|    +          | It is semi automated hence ease to use | 
 | Portability|    ++         | It is of light weight        |
@@ -69,6 +74,7 @@ Design 3
 Design 4
 
 | Objectives| Score Allocated| Justification for given score|
+|-----------|----------------|------------------------------|
 | Safety    |    0           | Can be self operated         |
 | Ease of use|  --           | Hard to handle model         |
 | Portability|   +           | Ease to handle               |
