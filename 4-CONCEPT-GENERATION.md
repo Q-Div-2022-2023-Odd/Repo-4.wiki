@@ -62,7 +62,7 @@ Function tree
 |-----|----------|-------|-------|-------|-------|
 |1| Switches| ![image](https://user-images.githubusercontent.com/119830709/209311246-d610cdfa-f539-4d0d-86cc-70086d625e29.png)|![image](https://user-images.githubusercontent.com/119830709/209312003-4973ec6f-7c8c-4634-b99c-45fa5e63e045.png)|![image](https://user-images.githubusercontent.com/119830709/209313691-1a831cf7-38ff-4ece-b04c-07436f505efc.png)|![image](https://user-images.githubusercontent.com/119830709/209312957-cf15774c-6ce7-4bf5-a31c-54b187e4ffa0.png)|
 |2| Gripping bottle| ![image](https://user-images.githubusercontent.com/119830709/209314060-0467bb12-c7e3-4986-ba02-71e33d7de59d.png)| ![image](https://user-images.githubusercontent.com/119830709/209314363-e5a4df37-c12c-4b30-80ce-0f1b75d43810.png)| ![image](https://user-images.githubusercontent.com/119830709/209314629-b0fe0704-0723-46d5-b4e3-dceaf26ae8ad.png)|-|
-|3| Objects| ![image](https://user-images.githubusercontent.com/119830709/209315180-4bf21788-57e4-4fcd-861f-3059013ee5ef.png)| ![image](https://user-images.githubusercontent.com/119830709/209315485-2bce59b3-ee03-4180-ba4a-58576cc8a509.png)| ![image](https://user-images.githubusercontent.com/119830709/209315721-b040193b-0799-45f3-940b-4164a77d6bf0.png)| -|
+|3| Objects| ![image](https://user-images.githubusercontent.com/119830709/209316636-af17671f-0d5d-41d1-99bc-1b8deb27a97a.png)| ![image](https://user-images.githubusercontent.com/119830709/209315485-2bce59b3-ee03-4180-ba4a-58576cc8a509.png)| ![image](https://user-images.githubusercontent.com/119830709/209315721-b040193b-0799-45f3-940b-4164a77d6bf0.png)| -|
 |4| Rangoli sensor| Radar sensor| Electric ceramic sensor| Manual powder senser| Metallic senser|
 
 
