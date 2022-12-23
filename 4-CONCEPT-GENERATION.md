@@ -61,9 +61,9 @@ Function tree
 |SL.NO| FUNCTIONS| MEAN 1| MEAN 2| MEAN 3| MEAN 4|
 |-----|----------|-------|-------|-------|-------|
 |1| Switches| ![image](https://user-images.githubusercontent.com/119830709/209269726-e283cf87-b647-4f42-8f13-7bc2568afdf3.png)| 
-![image](https://user-images.githubusercontent.com/119830709/209270121-142ef475-955e-4723-bb43-8101548a1c85.png)| 
-![image](https://user-images.githubusercontent.com/119830709/209270304-81c3aeca-de84-4966-ba82-3926fd3c425f.png)|
-![image](https://user-images.githubusercontent.com/119830709/209270459-77978579-5b15-4186-bffb-cc03fb34448f.png)|
+|----||-------|-------|![image](https://user-images.githubusercontent.com/119830709/209270121-142ef475-955e-4723-bb43-8101548a1c85.png)| 
+|------|------|-----|------|![image](https://user-images.githubusercontent.com/119830709/209270304-81c3aeca-de84-4966-ba82-3926fd3c425f.png)|
+|-----|-----|----|----|---|![image](https://user-images.githubusercontent.com/119830709/209270459-77978579-5b15-4186-bffb-cc03fb34448f.png)|
 
 
 
