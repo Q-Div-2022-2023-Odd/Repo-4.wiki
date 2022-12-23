@@ -88,3 +88,20 @@ SELECTED DESIGN
 ![image](https://user-images.githubusercontent.com/119830709/209304836-99a1cc76-4e77-4563-9eed-e9df92365493.png)
 
 
+PRODUCT ARCHITECTURE
+
+|Objective observed|
+|------------------|
+
+|User friendly|
+|Everyday use|
+|Portable|
+|Semiautomatic|
+
+FUNCTIONAL CLUSTERRING
+
+![image](https://user-images.githubusercontent.com/119830709/209307262-a4601fd2-5640-4381-bc63-9382fb133162.png)
+
+
+
+
