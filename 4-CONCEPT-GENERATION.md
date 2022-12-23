@@ -61,24 +61,7 @@ Function tree
 |SL.NO| FUNCTIONS| MEAN 1| MEAN 2| MEAN 3| MEAN 4|
 |-----|----------|-------|-------|-------|-------|
 |1| Switches| 
-![image](https://user-images.githubusercontent.com/119830709/209269323-ad2cecab-0e4a-4b11-858a-f67584bbbb65.png)|
- 
-
-|2| Rangoli sensor| Electric ceramic sensor| Radar sensor| Manual powered sensor| Metallic sensor|
-|3| Rangoli dispenser| Cones| Stensils| Plates| Rangeela pata|
-|4| Indications| Led lights| Led display| Buzzer sensor| CFL lights|
-   
-
-
-
-
-
-
-
-
-
-
-
+![image](https://user-images.githubusercontent.com/119830709/209269726-e283cf87-b647-4f42-8f13-7bc2568afdf3.png)|---|---|----|
 
 
 
