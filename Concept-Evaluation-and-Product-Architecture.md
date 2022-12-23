@@ -92,15 +92,23 @@ PRODUCT ARCHITECTURE
 
 |Objective observed|
 |------------------|
-
 |User friendly|
 |Everyday use|
 |Portable|
 |Semiautomatic|
 
-FUNCTIONAL CLUSTERRING
+FUNCTIONAL CLUSTERING
 
 ![image](https://user-images.githubusercontent.com/119830709/209307262-a4601fd2-5640-4381-bc63-9382fb133162.png)
+
+INTERACTION BETWEEN SUBSYSTEMS
+
+|SL.NO| SUBSYSTEM|
+|-----|----------|
+|1| Bot motion| 
+|2| User Interface |
+|3| Drawing unit|
+
 
 
 
