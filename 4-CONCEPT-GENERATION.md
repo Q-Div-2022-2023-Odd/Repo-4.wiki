@@ -13,6 +13,8 @@ FUNCTIONS
 |8|                          |Indicate the amount of rangoli present|
 |9|                          |Indicate the amount of rangoli present|
 |10|                         |Refill Rangoli|
+function tree
+  
                         
 
 
