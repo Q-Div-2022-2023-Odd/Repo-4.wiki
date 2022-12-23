@@ -3,6 +3,7 @@ FUNCTIONS
 4.1 Functions from User And Designer Perspective
 
 |SL.NO| Functions from User Perspective| Functions from Designer Perspective|
+|-----|--------------------------------|------------------------------------|
 |1| Drawing of rangoli design| Drawing of rangoli design|
 |2|--------------------------| Holding Dispenser|
 |3|--------------------------|Holding color in the container|
