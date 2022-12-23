@@ -60,7 +60,7 @@ Function tree
 
 |SL.NO| FUNCTIONS| MEAN 1| MEAN 2| MEAN 3| MEAN 4|
 |-----|----------|-------|-------|-------|-------|
-|1| Switches| ![image](https://user-images.githubusercontent.com/119830709/209311246-d610cdfa-f539-4d0d-86cc-70086d625e29.png)|![image](https://user-images.githubusercontent.com/119830709/209312003-4973ec6f-7c8c-4634-b99c-45fa5e63e045.png)|![image](https://userimages.githubusercontent.com/119830709/209312651-849adadd-46c1-4846-9a6c-8a2a5db1a67e.png)|![image](https://user-images.githubusercontent.com/119830709/209312957-cf15774c-6ce7-4bf5-a31c-54b187e4ffa0.png)|
+|1| Switches| ![image](https://user-images.githubusercontent.com/119830709/209311246-d610cdfa-f539-4d0d-86cc-70086d625e29.png)|![image](https://user-images.githubusercontent.com/119830709/209312003-4973ec6f-7c8c-4634-b99c-45fa5e63e045.png)|![image](https://user-images.githubusercontent.com/119830709/209313691-1a831cf7-38ff-4ece-b04c-07436f505efc.png)|![image](https://user-images.githubusercontent.com/119830709/209312957-cf15774c-6ce7-4bf5-a31c-54b187e4ffa0.png)|
 |2| Gripping bottle| 2 jaw parallel gripper| IHC robotic gripper| Soft gripper|-|
 |3| Objects| Plates| Rangeela pata| Cones| Galicha rangoli  pata|
 |4| Rangoli sensor| Radar sensor| Electric ceramic sensor| Manual powder senser| Metallic senser|
