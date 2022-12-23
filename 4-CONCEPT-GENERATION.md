@@ -60,7 +60,8 @@ Function tree
 
 |SL.NO| FUNCTIONS| MEAN 1| MEAN 2| MEAN 3| MEAN 4|
 |-----|----------|-------|-------|-------|-------|
-|1| Switches| ![image](https://user-images.githubusercontent.com/119830709/209311246-d610cdfa-f539-4d0d-86cc-70086d625e29.png)|[image(https://userimages.githubusercontent.com/119830709/209311647-2f5ce509-28ed-4cfb-8f86-9644dd2b78b4.png)|Tactile|SPST|
+|1| Switches| ![image](https://user-images.githubusercontent.com/119830709/209311246-d610cdfa-f539-4d0d-86cc-70086d625e29.png)|![image](https://user-images.githubusercontent.com/119830709/209312003-4973ec6f-7c8c-4634-b99c-45fa5e63e045.png)
+|Tactile|SPST|
 |2| Gripping bottle| 2 jaw parallel gripper| IHC robotic gripper| Soft gripper|-|
 |3| Objects| Plates| Rangeela pata| Cones| Galicha rangoli  pata|
 |4| Rangoli sensor| Radar sensor| Electric ceramic sensor| Manual powder senser| Metallic senser|
