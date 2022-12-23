@@ -13,14 +13,21 @@ FUNCTIONS
 |8|                          |Indicate the amount of rangoli present|
 |9|                          |Indicate the amount of rangoli present|
 |10|                         |Refill Rangoli|
+
+Function tree
+
 function tree
+![image](https://user-images.githubusercontent.com/119830709/209266531-98b770b0-c28f-4368-8ceb-2c4cdf8e0958.png)
+
   
+
+
                         
 
 
 
 
- 4.2 FUNCTION TREE                                                              
+                                
 
 
 
