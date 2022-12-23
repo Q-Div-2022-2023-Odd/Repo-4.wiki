@@ -11,8 +11,7 @@
 Weightage Of Stated Objectives
 
 | Objectives| Weightage|
-|------|--------|
-
+|-----------|----------|
 | Safety    | 8        |
 | Ease of use| 9       |
 | Portability|   5     |
