@@ -70,7 +70,7 @@ GENERATED CONCEPT
  
 design 1
 
-![image](https://user-images.githubusercontent.com/119830709/209298706-5dc59360-473d-4861-b7be-15425e336bb1.png)
+![image](https://user-images.githubusercontent.com/119830709/209298915-62d41db7-5410-4d23-aa73-14c3e0e22ddd.png)
 
 
 Design 2
