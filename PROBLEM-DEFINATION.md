@@ -1,6 +1,6 @@
 NEED STATEMENT
 
-"UK GRUHA SEVA different designs and patterns using" is in need of an automated rangoli drawing drawing machine that is able to draw different designs and patterns using rangoli on the floor.
+"UK GRUHA SEVA different designs and patterns using" is in need of an automated rangoli drawing machine that is able to draw different designs and patterns using rangoli on the floor.
 
 QUESTION AND ANSWER
 
